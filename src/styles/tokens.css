@@ -1,0 +1,56 @@
+:root {
+  /* Brand Palette */
+  --color-primary: #1b1464;
+  --color-primary-dark: #120d47;
+  --color-primary-light: #2d248a;
+  --color-accent: #e62e2d;
+  --color-accent-dark: #c4201f;
+  --color-accent-soft: #fef2f2;
+
+  /* Neutrals & Surfaces */
+  --color-bg: #ffffff;
+  --color-bg-muted: #f8fafc;
+  --color-bg-subtle: #f1f5f9;
+  --color-surface: #ffffff;
+
+  /* Typography Ink */
+  --color-text: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Radii & Shadows */
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(27, 20, 100, 0.12);
+  --shadow-elevated: 0 12px 32px -12px rgba(27, 20, 100, 0.18), 0 4px 12px -4px rgba(15, 23, 42, 0.08);
+
+  /* Layout */
+  --container-max: 1200px;
+  --header-height: 72px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
