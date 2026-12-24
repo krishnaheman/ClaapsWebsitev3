@@ -30,7 +30,7 @@
   --shadow-elevated: 0 12px 32px -12px rgba(27, 20, 100, 0.18), 0 4px 12px -4px rgba(15, 23, 42, 0.08);
 
   /* Layout */
-  --container-max: 1200px;
+  --container-max: 1440px;
   --header-height: 72px;
 
   /* Motion */

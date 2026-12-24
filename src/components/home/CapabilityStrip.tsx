@@ -12,7 +12,7 @@ const stripItems = [
 export function CapabilityStrip() {
   return (
     <section
-      className="border-b border-line bg-surface-muted/80 py-5"
+      className="border-y border-line bg-surface-muted/80 py-6"
       aria-label="Core AI solution categories"
     >
       <div className="container-page">

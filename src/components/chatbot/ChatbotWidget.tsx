@@ -249,7 +249,7 @@ export function ChatbotWidget() {
               duration: prefersReducedMotion ? 0 : 0.2,
               ease: [0.16, 1, 0.3, 1],
             }}
-            className="pointer-events-auto flex h-[540px] max-h-[calc(100vh-6rem)] w-[calc(100vw-2rem)] max-w-[380px] flex-col overflow-hidden rounded-card border border-line bg-white shadow-elevated"
+            className="pointer-events-auto flex h-[520px] max-h-[calc(100dvh-5.5rem)] w-[calc(100vw-2rem)] max-w-[380px] flex-col overflow-hidden rounded-card border border-line bg-white shadow-elevated"
           >
             {/* Header */}
             <div className="flex items-center justify-between bg-brand-primary px-4 py-3.5 text-white">

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
-import { CapabilityStrip } from "@/components/home/CapabilityStrip";
+import { ClientLogosStrip } from "@/components/home/ClientLogosStrip";
 import { SolutionsPreview } from "@/components/home/SolutionsPreview";
 import { CapabilitiesAndProcess } from "@/components/home/CapabilitiesAndProcess";
 import { CaseStudiesAndTechSection } from "@/components/home/CaseStudiesAndTechSection";
@@ -16,7 +16,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <CapabilityStrip />
+      <ClientLogosStrip />
       <SolutionsPreview />
       <CapabilitiesAndProcess />
       <CaseStudiesAndTechSection />

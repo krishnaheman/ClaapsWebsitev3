@@ -26,6 +26,8 @@ export interface Solution {
     | "Workflow"
     | "TrendingUp"
     | "FileText";
+  imageSrc: string;
+  imageAlt: string;
   status: "Draft" | "Illustrative" | "Available" | "Popular";
   isDraft: boolean;
   industries: string[];

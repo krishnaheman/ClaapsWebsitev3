@@ -3,9 +3,15 @@ import { LinkButton } from "@/components/ui/Button";
 
 export function CtaBand() {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="border-t border-slate-200/80 bg-[#F1F4FB] py-16 sm:py-20">
       <div className="container-page">
-        <div className="relative overflow-hidden rounded-card bg-brand-primary px-6 py-12 text-white shadow-elevated sm:px-12 sm:py-16">
+        <div
+          className="relative overflow-hidden rounded-card px-6 py-12 text-white shadow-elevated sm:px-12 sm:py-16"
+          style={{
+            background:
+              "linear-gradient(125deg, #0D0A3B 0%, #1B1464 60%, #271E84 100%)",
+          }}
+        >
           <div
             className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-brand-accent/25 blur-3xl"
             aria-hidden="true"

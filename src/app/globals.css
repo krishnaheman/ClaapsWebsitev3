@@ -7,6 +7,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+    max-width: 100%;
     color: var(--color-text);
     background-color: var(--color-bg);
     -webkit-font-smoothing: antialiased;
@@ -15,6 +17,8 @@
 
   body {
     min-height: 100vh;
+    overflow-x: hidden;
+    max-width: 100%;
     background-color: var(--color-bg);
     color: var(--color-text);
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
@@ -32,14 +36,21 @@
     max-width: var(--container-max);
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 
-  @media (min-width: 768px) {
+  @media (min-width: 640px) {
     .container-page {
-      padding-left: 2rem;
-      padding-right: 2rem;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-page {
+      padding-left: 2.5rem;
+      padding-right: 2.5rem;
     }
   }
 
@@ -53,5 +64,49 @@
 
   .section-copy {
     @apply text-base leading-relaxed text-ink-secondary sm:text-lg;
+  }
+
+  .claaps-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: claaps-marquee 38s linear infinite;
+    will-change: transform;
+  }
+
+  .claaps-marquee-wrapper:hover .claaps-marquee-track,
+  .claaps-marquee-wrapper:focus-within .claaps-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes claaps-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .claaps-marquee-track {
+    animation: none !important;
+    transform: none !important;
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (min-width: 640px) {
+  .claaps-marquee-track {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (min-width: 1024px) {
+  .claaps-marquee-track {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }

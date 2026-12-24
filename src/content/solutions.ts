@@ -27,6 +27,8 @@ export const solutions: Solution[] = [
     approach:
       "We design scripted + guardrail-protected voice flows connected to your calendar, ticketing system, or CRM—with full call transcripts, opt-out compliance, and instant warm-transfer rules.",
     iconName: "PhoneCall",
+    imageSrc: "/images/solutions/voice-agents.jpg",
+    imageAlt: "Business telephone against a dark slate background representing AI calling and voice agents",
     status: "Draft",
     isDraft: true,
     industries: ["Healthcare & Diagnostics", "Retail & E-Commerce", "Finance & Banking"],
@@ -63,6 +65,8 @@ export const solutions: Solution[] = [
     approach:
       "We pair deterministic FAQ routing and retrieval guardrails with clean UI widgets, lead-capture forms, and transparent handoff links to your support team.",
     iconName: "Bot",
+    imageSrc: "/images/solutions/ai-chatbots.jpg",
+    imageAlt: "Modern bright laptop and monitor desk workspace representing AI chatbots and support assistants",
     status: "Draft",
     isDraft: true,
     industries: ["Enterprise SaaS & IT", "Retail & E-Commerce", "Healthcare & Diagnostics"],
@@ -99,6 +103,8 @@ export const solutions: Solution[] = [
     approach:
       "We implement clean document chunking, hybrid keyword + semantic search, role-based filtering, and automated citation checks so every answer traces back to an approved source.",
     iconName: "SearchCheck",
+    imageSrc: "/images/solutions/rag-knowledge-search.jpg",
+    imageAlt: "Enterprise data center server racks with fiber optic cabling representing RAG knowledge search",
     status: "Draft",
     isDraft: true,
     industries: ["Enterprise SaaS & IT", "Finance & Banking", "Manufacturing"],
@@ -135,6 +141,8 @@ export const solutions: Solution[] = [
     approach:
       "We map your workflow end-to-end, separate deterministic business rules from AI judgment steps, and ship resilient automations with retry logic and full audit histories.",
     iconName: "Workflow",
+    imageSrc: "/images/solutions/workflow-automation.jpg",
+    imageAlt: "Engineering team collaborating on laptops around a table representing AI workflow automation",
     status: "Draft",
     isDraft: true,
     industries: ["Logistics & Supply Chain", "Enterprise SaaS & IT", "Retail & E-Commerce"],
@@ -171,6 +179,8 @@ export const solutions: Solution[] = [
     approach:
       "We pair structured layout parsing with Zod-validated extraction schemas, duplicate detection, and a clean review queue for low-confidence exceptions.",
     iconName: "FileText",
+    imageSrc: "/images/solutions/document-parsing.jpg",
+    imageAlt: "Close-up of a pen signing a structured business contract representing document parsing and data extraction",
     status: "Illustrative",
     isDraft: true,
     industries: ["Finance & Banking", "Logistics & Supply Chain", "Manufacturing"],
@@ -207,6 +217,8 @@ export const solutions: Solution[] = [
     approach:
       "We unify data sources into clean metric layers, benchmark interpretable forecasting models, and deliver lightweight dashboards paired with variance summaries.",
     iconName: "TrendingUp",
+    imageSrc: "/images/solutions/predictive-analytics.jpg",
+    imageAlt: "Laptop screen displaying real-time analytics charts and performance metrics representing predictive forecasting",
     status: "Draft",
     isDraft: true,
     industries: ["Retail & E-Commerce", "Manufacturing", "Finance & Banking"],

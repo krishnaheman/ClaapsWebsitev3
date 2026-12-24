@@ -8,7 +8,7 @@ import { LinkButton } from "@/components/ui/Button";
 export function CaseStudiesAndTechSection() {
   return (
     <>
-      <section className="border-t border-line bg-white py-16 sm:py-20">
+      <section className="border-t border-slate-200/80 bg-[#EEF2FF] py-16 sm:py-20">
         <div className="container-page">
           <SectionHeading
             eyebrow="Featured Case Studies"
@@ -26,7 +26,7 @@ export function CaseStudiesAndTechSection() {
             {caseStudies.map((study) => (
               <article
                 key={study.id}
-                className="flex flex-col rounded-card border border-line bg-surface-muted/50 p-6 shadow-card"
+                className="flex flex-col rounded-card border border-slate-200/90 bg-white p-6 shadow-card transition-colors hover:border-brand-primary/30"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <Badge tone="primary">{study.industry}</Badge>
@@ -71,7 +71,7 @@ export function CaseStudiesAndTechSection() {
         </div>
       </section>
 
-      <section className="border-t border-line bg-surface-muted py-14 sm:py-16">
+      <section className="border-t border-slate-200/80 bg-[#F4F6FB] py-14 sm:py-16">
         <div className="container-page">
           <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <div>
