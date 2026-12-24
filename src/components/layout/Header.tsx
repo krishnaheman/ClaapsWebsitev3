@@ -38,21 +38,17 @@ export function Header() {
       <header
         className={`${isHome ? "fixed left-0 right-0 top-0" : "sticky top-0"} z-40 transition-all duration-300 ${
           isOverHero
-            ? "border-b border-transparent bg-transparent"
-            : "border-b border-line bg-white/95 shadow-sm backdrop-blur-md"
+            ? "border-b border-white/10 bg-[#0D0A3B]/20 backdrop-blur-sm"
+            : "border-b border-white/15 bg-[#0D0A3B]/75 shadow-lg backdrop-blur-md"
         }`}
       >
         <div className="container-page flex h-[var(--header-height)] items-center justify-between gap-4">
           <Link
             href="/"
-            className={`shrink-0 rounded-md focus:outline-none focus-visible:ring-2 ${
-              isOverHero
-                ? "focus-visible:ring-white"
-                : "focus-visible:ring-brand-primary"
-            }`}
+            className="shrink-0 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
             aria-label="CLAAPS Technology & Services home"
           >
-            <BrandLogo variant={isOverHero ? "light" : "dark"} size="header" />
+            <BrandLogo variant="light" size="header" />
           </Link>
 
           <nav
@@ -71,13 +67,9 @@ export function Header() {
                   href={item.href}
                   aria-current={isActive ? "page" : undefined}
                   className={`whitespace-nowrap rounded-control px-2 py-2 text-[13px] font-medium transition-colors xl:px-3 xl:text-sm ${
-                    isOverHero
-                      ? isActive
-                        ? "bg-white/15 font-semibold text-white"
-                        : "text-white/85 hover:bg-white/10 hover:text-white"
-                      : isActive
-                        ? "bg-brand-primary/8 font-semibold text-brand-primary"
-                        : "text-ink-secondary hover:bg-surface-muted hover:text-brand-primary"
+                    isActive
+                      ? "bg-white/15 font-semibold text-white"
+                      : "text-white/90 hover:bg-white/10 hover:text-white"
                   }`}
                 >
                   {item.label}
@@ -89,7 +81,7 @@ export function Header() {
           <div className="hidden shrink-0 items-center gap-2 lg:flex">
             <LinkButton
               href="/contact"
-              variant={isOverHero ? "accent" : "primary"}
+              variant="accent"
               size="sm"
               className="whitespace-nowrap"
             >
@@ -100,11 +92,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setMobileOpen(true)}
-            className={`inline-flex items-center justify-center rounded-control border p-2 transition-colors focus:outline-none focus-visible:ring-2 lg:hidden ${
-              isOverHero
-                ? "border-white/25 bg-white/10 text-white hover:bg-white/20 focus-visible:ring-white"
-                : "border-line text-brand-primary hover:bg-surface-muted focus-visible:ring-brand-primary"
-            }`}
+            className="inline-flex items-center justify-center rounded-control border border-white/25 bg-white/10 p-2 text-white transition-colors hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white lg:hidden"
             aria-label="Open navigation menu"
             aria-expanded={mobileOpen}
             aria-controls="mobile-navigation-drawer"
