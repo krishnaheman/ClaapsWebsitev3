@@ -183,7 +183,7 @@ export function ContactForm({ solutionTitles }: ContactFormProps) {
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-ink-muted">
-          Validated securely via Zod on our server route. No third-party tracking.
+          Validated securely via Zod on our server route. No third-party tracking. Do not enter API keys, passwords, or card numbers.
         </p>
         <Button type="submit" variant="accent" size="lg" disabled={status === "submitting"}>
           {status === "submitting" ? (

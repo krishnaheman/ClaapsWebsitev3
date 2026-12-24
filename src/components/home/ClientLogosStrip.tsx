@@ -7,7 +7,6 @@ import {
   Cpu,
   Film,
   FlaskConical,
-  Handshake,
   Layers,
   Radio,
   Shield,
@@ -42,8 +41,6 @@ const CLIENT_COMPANIES: ClientEntry[] = [
   { slug: "entertainment-partners", name: "Entertainment Partners", accent: "bg-slate-200 text-slate-800", icon: Film },
   { slug: "ocado", name: "Ocado", accent: "bg-fuchsia-100 text-fuchsia-800", icon: ShoppingCart },
   { slug: "crown-castle", name: "Crown Castle", accent: "bg-blue-100 text-blue-800", icon: Building2 },
-  // Draft 12th slot — replace name & place approved logo at /public/images/clients/partner-company-12.(svg|png|webp)
-  { slug: "partner-company-12", name: "Partner Company (Pending Approval)", accent: "bg-slate-100 text-slate-700", icon: Handshake },
 ];
 
 const SUPPORTED_EXTENSIONS = [".svg", ".png", ".webp"] as const;
@@ -126,7 +123,7 @@ export function ClientLogosStrip() {
           />
 
           <div className="claaps-marquee-track group-hover:[animation-play-state:paused]">
-            {/* Primary track (12 tiles) */}
+            {/* Primary track (11 tiles) */}
             <div className="flex shrink-0 items-center gap-4 pr-4 motion-reduce:contents">
               {items.map((company) => (
                 <LogoTile key={`primary-${company.slug}`} company={company} />

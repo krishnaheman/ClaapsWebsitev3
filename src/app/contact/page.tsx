@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, ShieldCheck } from "lucide-react";
+import { Clock, Globe, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { solutions } from "@/content/solutions";
 import { ContactForm } from "@/components/contact/ContactForm";
 
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL || "hello@claaps.example.com";
+  const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL || "info@claaps.com";
 
   return (
     <>
@@ -48,9 +48,23 @@ export default function ContactPage() {
                     <p className="font-semibold text-brand-primary">Email</p>
                     <a
                       href={`mailto:${email}`}
-                      className="hover:text-brand-accent transition-colors"
+                      className="transition-colors hover:text-brand-accent"
                     >
                       {email}
+                    </a>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Globe className="mt-0.5 h-4 w-4 shrink-0 text-brand-accent" />
+                  <div>
+                    <p className="font-semibold text-brand-primary">Website</p>
+                    <a
+                      href="https://www.claaps.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="transition-colors hover:text-brand-accent"
+                    >
+                      www.claaps.com
                     </a>
                   </div>
                 </li>
@@ -58,7 +72,17 @@ export default function ContactPage() {
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-accent" />
                   <div>
                     <p className="font-semibold text-brand-primary">Location</p>
-                    <p>India &bull; Serving global teams remotely</p>
+                    <p>24285 Katy Freeway, Suite #300-102, Katy, TX 77494</p>
+                  </div>
+                </li>
+                <li className="flex items-start gap-3">
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-accent" />
+                  <div>
+                    <p className="font-semibold text-brand-primary">Phone</p>
+                    {/* TODO: Replace with the approved primary phone number confirmed by the team leader */}
+                    <p className="text-ink-muted">
+                      TODO: Pending team leader confirmation
+                    </p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
